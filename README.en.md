@@ -1,14 +1,36 @@
-# Ombre Workbench (多维影奏工作台)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.png">
+    <img src="assets/logo-light.png" alt="多维影奏 Ombre" width="420">
+  </picture>
+</p>
 
-[中文](README.md)
+<h1 align="center">Ombre Workbench (多维影奏工作台)</h1>
+
+<p align="center"><b>A live-streaming workbench for Bilibili streamers</b></p>
+
+<p align="center">
+  <img alt="version" src="https://img.shields.io/badge/version-0.1.0%20closed%20beta-b0485a">
+  <img alt="platform" src="https://img.shields.io/badge/platform-Windows%20%7C%20Web-4a3532">
+  <img alt="stack" src="https://img.shields.io/badge/TypeScript-Node.js%2022-3178c6">
+  <img alt="updated" src="https://img.shields.io/badge/updated-2026--12-8a6d6a">
+</p>
+
+<p align="center"><a href="README.md">中文</a></p>
+
+<p align="center"><img src="assets/cover.png" alt="Ombre Workbench" width="880"></p>
+
+<p align="center">
+  <img src="assets/live-mode.gif" alt="Live mode demo animation" width="720">
+  <br>
+  <sub>Live mode (demo data)</sub>
+</p>
 
 Ombre Workbench is a live-streaming workbench for streamers on Bilibili. Once a stream starts, it receives the room's chat messages, gifts, Super Chats and Captain subscriptions through Bilibili's official Live Open Platform API, and turns them into a dashboard, a song-request queue, interactive tools and post-stream reports. It also produces overlay widgets that can be added to Bilibili's streaming tool or OBS as browser sources.
 
 There are two editions: a Windows desktop app and a web edition. The desktop app is the main product and has the full feature set. The web edition covers the core features. Both share one codebase and the same data rules.
 
 The project is in closed testing and has not been released yet. This repository contains only a description and screenshots, with no source code. All screenshots use demo data.
-
-![Live mode](assets/live-mode.gif)
 
 ## Screenshots
 
@@ -89,7 +111,10 @@ Every AI feature follows three rules: off by default, the streamer's own key, an
 
 ## Author
 
-YNC小影子 (GitHub: [@YNCShadow](https://github.com/YNCShadow))
+YNC小影子
+
+- GitHub: [@YNCShadow](https://github.com/YNCShadow)
+- X: [@YNCShadow](https://x.com/YNCShadow)
 
 Studio credit: 多维影奏 Ombre
 

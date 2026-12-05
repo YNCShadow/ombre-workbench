@@ -1,14 +1,36 @@
-# 多维影奏工作台 · Ombre Workbench
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.png">
+    <img src="assets/logo-light.png" alt="多维影奏 Ombre" width="420">
+  </picture>
+</p>
 
-[English](README.en.md)
+<h1 align="center">多维影奏工作台 · Ombre Workbench</h1>
+
+<p align="center"><b>面向 B 站主播的直播工作台</b></p>
+
+<p align="center">
+  <img alt="版本" src="https://img.shields.io/badge/版本-0.1.0%20内测-b0485a">
+  <img alt="平台" src="https://img.shields.io/badge/平台-Windows%20%7C%20Web-4a3532">
+  <img alt="技术栈" src="https://img.shields.io/badge/TypeScript-Node.js%2022-3178c6">
+  <img alt="更新" src="https://img.shields.io/badge/更新-2026--12-8a6d6a">
+</p>
+
+<p align="center"><a href="README.en.md">English</a></p>
+
+<p align="center"><img src="assets/cover.png" alt="多维影奏工作台" width="880"></p>
+
+<p align="center">
+  <img src="assets/live-mode.gif" alt="直播中模式演示动图" width="720">
+  <br>
+  <sub>直播中模式（演示数据）</sub>
+</p>
 
 多维影奏工作台是面向 B 站主播的直播工作台。开播后，它通过 B 站直播开放平台的官方接口接收直播间的弹幕和礼物（包括 SC 和大航海），整理成总览页、点歌队列和直播复盘，并提供一组互动工具。它还能生成画面挂件，放进直播姬或 OBS 的「浏览器源」里使用。
 
 工作台有 Windows 桌面版和网站版。桌面版是主要产品，功能最完整。网站版提供其中的核心部分。两版共用一套代码，数据口径一致。
 
 项目目前处于内测阶段，尚未正式发布。本仓库只放介绍和截图，不包含源码。截图均来自演示数据。
-
-![直播中模式](assets/live-mode.gif)
 
 ## 界面
 
@@ -89,7 +111,10 @@
 
 ## 作者
 
-YNC小影子（GitHub：[@YNCShadow](https://github.com/YNCShadow)）
+YNC小影子
+
+- GitHub：[@YNCShadow](https://github.com/YNCShadow)
+- X：[@YNCShadow](https://x.com/YNCShadow)
 
 工作室署名：多维影奏 Ombre
 
